@@ -132,3 +132,4 @@ To run the automated test suite verifying chunking, vector indexing, search, and
 ./.venv/bin/python test_rag.py
 ```
 # GenAi_assign
+# ChatBot
